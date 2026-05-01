@@ -1,0 +1,10 @@
+TahrirStreet/#/Cairo/#/12
+NasrRoad/#/Giza/#/45
+ElHaramStreet/#/Giza/#/102
+AlexCorniche/#/Alexandria/#/7
+FaisalStreet/#/Giza/#/88
+SalahSalem/#/Cairo/#/23
+PortSaidStreet/#/Mansoura/#/56
+UniversityRoad/#/Zagazig/#/14
+SeaViewStreet/#/Hurghada/#/3
+ElMahattaStreet/#/Tanta/#/67

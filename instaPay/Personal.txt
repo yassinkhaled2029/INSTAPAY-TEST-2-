@@ -1,0 +1,10 @@
+Ahmed_Yasser#1001#pass123#01012345678#ahmed@gmail.com
+sara_m#1002#sara2024#01123456789#sara@yahoo.com
+omar_h#1003#omar_secure#01234567890#omar@hotmail.com
+mona_adel#1004#mona@321#01098765432#mona@gmail.com
+youssef_ehab#1005#ye_pass#01111111111#youssef@outlook.com
+nour_t#1006#nourpass#01222222222#nour@gmail.com
+khaled_s#1007#khaled123#01033333333#khaled@yahoo.com
+laila_f#1008#laila456#01144444444#laila@gmail.com
+hassan_m#1009#hassan789#01255555555#hassan@hotmail.com
+dina_s#1010#dina_pass#01066666666#dina@gmail.com

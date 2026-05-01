@@ -1,0 +1,11 @@
+﻿  instaPay.cpp
+C:\Users\DELL\Desktop\full project\InstaPay-master\instaPay\FilesLayer.h(46,35): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'instaPay.cpp')
+  
+C:\Users\DELL\Desktop\full project\InstaPay-master\instaPay\MainMenu.h(53,14): warning C4101: 'Answer': unreferenced local variable
+  (compiling source file 'instaPay.cpp')
+  
+C:\Users\DELL\Desktop\full project\InstaPay-master\instaPay\MainMenu.h(364,21): warning C4129: 'I': unrecognized character escape sequence
+  (compiling source file 'instaPay.cpp')
+  
+  instaPay.vcxproj -> C:\Users\DELL\Desktop\full project\InstaPay-master\x64\Debug\instaPay.exe
